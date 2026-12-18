@@ -1,0 +1,12 @@
+k, redundancy (0 = midpoint), D, p, v: 2 0 2 0.5 0.866025404
+k, redundancy (0 = midpoint), D, p, v: 2 1 2 0.5 0.866025404
+k, redundancy (0 = midpoint), D, p, v: 3 0 2 0.5 0.816496581
+k, redundancy (0 = midpoint), D, p, v: 3 1 4 0.25 0.912870929
+k, redundancy (0 = midpoint), D, p, v: 3 2 2 0.5 0.816496581
+k, redundancy (0 = midpoint), D, p, v: 4 0 4 0.5 0.790569415
+k, redundancy (0 = midpoint), D, p, v: 4 1 8 0.125 0.935414347
+k, redundancy (0 = midpoint), D, p, v: 4 2 4 0.25 0.866025404
+60 noncommuting, unequal-success decoder checks passed
+Even answer dimensions 2..18: trace, squares, orthogonality and pairs passed
+Optimal unseeded midpoint rank factors for k=2..7 and 8..15: 4 and 6
+Exact shell, parity, diagonal mass and active face checks: 297
